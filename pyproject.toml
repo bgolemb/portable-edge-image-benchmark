@@ -9,13 +9,13 @@ description = "Compare PyTorch and ONNX Runtime inference for resource-conscious
 readme = "README.md"
 requires-python = ">=3.11,<3.12"
 dependencies = [
-    "numpy<2",
+    "numpy>=1.26,<2",
     "onnx",
     "onnxruntime",
     "onnxscript",
     "pillow",
-    "torch",
-    "torchvision",
+    "torch>=2.5",
+    "torchvision>=0.20",
 ]
 
 [tool.setuptools.packages.find]
