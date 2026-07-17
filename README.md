@@ -22,4 +22,6 @@ The first milestone will:
 
 ## Status
 
-Repository and development environment setup in progress.
+The PyTorch single-image baseline is complete. MobileNetV3 Small correctly
+classifies the repository sample image using the preprocessing associated with
+its TorchVision weights. ONNX export and runtime parity validation are next.
